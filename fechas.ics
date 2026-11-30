@@ -8,8 +8,52 @@ X-WR-TIMEZONE:America/Mexico_City
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:mx-dof-5805842@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Informativo · Convocatoria para elegir representantes civiles en 
+ Sistema de Protección de la Niñez
+DESCRIPTION:Aviso administrativo sin impacto para empresas manufactureras.
+ \n\nhttps://vigiadof.com/p/dof/5805842/
+URL:https://vigiadof.com/p/dof/5805842/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-bc-poe-periodico-65-cxxxiii-20261127-seccion-i-i1@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Revisa · Convocatorias de licitación pública en Baja California
+  para telefonía IP y mobiliario escolar
+DESCRIPTION:Oficialía Mayor de Gobierno de Baja California convoca a dos 
+ licitaciones públicas regionales: la 32065001-120-2026 para adquisición
+  de solución de telefonía IP para la Secretaría de Seguridad Ciudadana
+  (Mexicali y…\n\nhttps://vigiadof.com/p/baja-california/periodico-65-cx
+ xxiii-20261127-seccion-i-i1/
+URL:https://vigiadof.com/p/baja-california/periodico-65-cxxxiii-20261127-s
+ eccion-i-i1/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-bc-poe-periodico-65-cxxxiii-20261127-indice-i14@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Actúa · Reformas laborales en Baja California: permiso por adopc
+ ión y reconocimiento del servicio social
+DESCRIPTION:Se reforma el artículo 11 constitucional de Baja California p
+ ara incluir un permiso de 90 días por adopción como causa justificada l
+ aboral\, y el Decreto 336 adiciona el artículo 36 BIS a la Ley de la Juv
+ entud\,…\n\nhttps://vigiadof.com/p/baja-california/periodico-65-cxxxiii
+ -20261127-indice-i14/
+URL:https://vigiadof.com/p/baja-california/periodico-65-cxxxiii-20261127-i
+ ndice-i14/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx-dof-5805519@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:Revisa · Decreto amplía vigencia de reglas para importación def
@@ -22,8 +66,48 @@ URL:https://vigiadof.com/p/dof/5805519/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx-dof-5805812@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Revisa · SHCP publica estímulos fiscales a gasolinas en frontera
+  norte del 28 nov al 4 dic 2026
+DESCRIPTION:La SHCP (Acuerdo 179/2026) publica los montos del estímulo fi
+ scal al IEPS aplicable a la venta de gasolinas en la franja fronteriza no
+ rte (0-45 km) para el periodo del 28 de noviembre al 4 de diciembre de 20
+ 26\, por zona…\n\nhttps://vigiadof.com/p/dof/5805812/
+URL:https://vigiadof.com/p/dof/5805812/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-dof-5805813@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+SUMMARY:Informativo · SHCP publica estímulos fiscales a gasolinas en fro
+ ntera con Guatemala
+DESCRIPTION:La SHCP publicó los montos del estímulo fiscal a la enajenac
+ ión de gasolinas en municipios fronterizos con Guatemala (Campeche\, Tab
+ asco\, Chiapas)\, vigentes del 28 de noviembre al 4 de diciembre de 2026\
+ , con montos que…\n\nhttps://vigiadof.com/p/dof/5805813/
+URL:https://vigiadof.com/p/dof/5805813/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-dof-5805817@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Informativo · IMSS-BIENESTAR publica Código de Conducta para su 
+ personal
+DESCRIPTION:Aviso interno sin impacto en empresas exportadoras.\n\nhttps:/
+ /vigiadof.com/p/dof/5805817/
+URL:https://vigiadof.com/p/dof/5805817/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx-dof-5805534@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Actúa · SICT restringe horarios de tránsito de grúas y cargas 
@@ -37,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5805363@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Informativo · Estímulos fiscales a gasolina y diésel para secto
@@ -51,7 +135,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-poj-142-261126-pdf-p13@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Gasoductos de Tamaulipas publica tarifas de transporte d
@@ -65,7 +149,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804787@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Revisa · CNBV modifica disposiciones aplicables a proveedores de 
@@ -79,7 +163,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804791@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Actúa · SE modifica Acuerdo NICO: se crean 11 y suprimen 4 Núme
@@ -93,7 +177,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-140-241126-pdf-p4@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Decreto federal reforma la Ley Aduanera en materia de va
@@ -108,7 +192,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-140-241126-pdf-p13@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Actúa · Requisitos de inscripción y documentación para licitac
@@ -123,7 +207,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804614@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:Informativo · FONATUR convoca licitación pública para venta de 
@@ -137,7 +221,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po93-2026-pdf-i17@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Informativo · Decreto reforma artículo 103 de la Ley Estatal de 
@@ -151,7 +235,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-64-cxxxiii-20261120-seccion-i-i2@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Informativo · Licitación pública para reparación de motores de
@@ -167,7 +251,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-64-cxxxiii-20261120-seccion-i-i5@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:Informativo · Licitación pública para plataforma de reconocimie
@@ -183,7 +267,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-64-cxxxiii-20261120-indice-i12@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Actúa · Convocatoria Pública Estatal No. 05 para obra en San Qu
@@ -199,7 +283,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-64-cxxxiii-20261120-indice-i13@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Revisa · Convocatoria de licitación pública para bacheo asfált
@@ -215,7 +299,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804577@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Revisa · SHCP publica estímulo fiscal IEPS a gasolinas y diésel
@@ -229,7 +313,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804578@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Revisa · SHCP publica estímulos fiscales a gasolinas en frontera
@@ -243,7 +327,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804579@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Informativo · SHCP publica estímulos fiscales a gasolinas en fro
@@ -257,7 +341,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5804508@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Actúa · SE publica Decisión No. 11 que actualiza reglas de orig
@@ -271,7 +355,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-ext-no-43-201126-pdf-p1@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:Informativo · Tamaulipas reforma leyes de Salud\, Tránsito y Tur
@@ -286,7 +370,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-139-191126-pdf-p6@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Informativo · Convocatoria de licitación pública del gobierno d
@@ -300,7 +384,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-139-191126-pdf-p9@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Informativo · Licitación pública para suministro de combustible
@@ -314,7 +398,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-139-191126-pdf-p10@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:Actúa · Requisitos de inscripción y pago para licitación públ
@@ -328,8 +412,22 @@ URL:https://vigiadof.com/p/tamaulipas/cli-139-191126-pdf-p10/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:mx-coah-poe-92-cs-17-nov-2026-pdf-p2@vigia
+DTSTAMP:20261130T093210Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Informativo · Reforman reglamento interior de la Comisión de Bú
+ squeda de Coahuila
+DESCRIPTION:No aplica para empresas manufactureras de exportación\; se tr
+ ata de ajustes administrativos internos de la Comisión de Búsqueda del 
+ Estado de Coahuila.\n\nhttps://vigiadof.com/p/coahuila/92-cs-17-nov-2026-
+ pdf-p2/
+URL:https://vigiadof.com/p/coahuila/92-cs-17-nov-2026-pdf-p2/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx-dof-5803871@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · FOVISSSTE aprueba Programa de Financiamiento 2027 c
@@ -343,7 +441,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-137-171126-pdf-p3@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Suprimen Juntas Especiales de Conciliación y Arbitraje 
@@ -358,7 +456,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-137-171126-pdf-p6@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Informativo · Licitación pública de equipo médico e instrument
@@ -372,7 +470,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-63-cxxxiii-20261113-indice-i4@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Informativo · UABC convoca licitación para construir hospital de
@@ -388,7 +486,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5803757@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Se expide la Ley de Ingresos de la Federación para 2027
@@ -400,78 +498,8 @@ URL:https://vigiadof.com/p/dof/5803757/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-dof-5803838@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Informativo · Reforman Ley General de Turismo para proteger a men
- ores
-DESCRIPTION:Se adicionan las fracciones X Bis y X Ter al artículo 58 de l
- a Ley General de Turismo\, que obligan a los prestadores de servicios tur
- ísticos a implementar protocolos de detección de posibles delitos contr
- a niñas\, niños…\n\nhttps://vigiadof.com/p/dof/5803838/
-URL:https://vigiadof.com/p/dof/5803838/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-dof-5803840@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Revisa · SHCP publica estímulos fiscales IEPS para gasolinas y d
- iésel del 14 al 20 de noviembre 2026
-DESCRIPTION:La SHCP publicó el Acuerdo 169/2026 con los porcentajes y mon
- tos del estímulo fiscal al IEPS aplicables a gasolinas y diésel del 14 
- al 20 de noviembre de 2026. El estímulo para diésel es de 100% ($7.3634
- /litro) y para…\n\nhttps://vigiadof.com/p/dof/5803840/
-URL:https://vigiadof.com/p/dof/5803840/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-dof-5803841@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Revisa · SHCP publica estímulos fiscales a gasolinas en frontera
-  norte para el 14-20 de noviembre de 2026
-DESCRIPTION:La Secretaría de Hacienda y Crédito Público (SHCP) da a con
- ocer\, mediante el Acuerdo 170/2026\, los montos del estímulo fiscal al 
- IEPS aplicable a la venta de gasolinas en la franja fronteriza de 20 km y
-  en la zona de 20…\n\nhttps://vigiadof.com/p/dof/5803841/
-URL:https://vigiadof.com/p/dof/5803841/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-dof-5803842@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261114
-DTEND;VALUE=DATE:20261115
-SUMMARY:Informativo · SHCP publica estímulos fiscales a gasolinas en fro
- ntera con Guatemala (14-20 nov 2026)
-DESCRIPTION:La Secretaría de Hacienda da a conocer los montos del estímu
- lo fiscal aplicable a la venta de gasolinas en municipios fronterizos con
-  Guatemala (Campeche\, Tabasco y Chiapas) para el periodo del 14 al 20 de
-  noviembre de…\n\nhttps://vigiadof.com/p/dof/5803842/
-URL:https://vigiadof.com/p/dof/5803842/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-chih-poe-po90-2026-ocr-pdf-i6@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Informativo · Chihuahua amplía horario de venta de alcohol por '
- El Buen Fin' y temporada decembrina
-DESCRIPTION:La Subsecretaría de Gobernación de Chihuahua amplía el hora
- rio de establecimientos que venden bebidas alcohólicas del 13 de noviemb
- re de 2026 al 6 de enero de 2027\, con horarios diferenciados por tipo de
-  giro (ej.…\n\nhttps://vigiadof.com/p/chihuahua/po90-2026-ocr-pdf-i6/
-URL:https://vigiadof.com/p/chihuahua/po90-2026-ocr-pdf-i6/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i8@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Informativo · COBACH Chihuahua licita mantenimiento e impermeabil
@@ -486,7 +514,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i9@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Revisa · Convocatoria ICHIFE-LP-ADQ-008-2026 para equipamiento de
@@ -500,7 +528,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i10@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Revisa · Convocatoria de licitación pública para techumbre met
@@ -515,7 +543,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i11@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
 SUMMARY:Revisa · Convocatoria de licitación pública para obras educativ
@@ -529,7 +557,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i13@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Informativo · Chihuahua licita 1\,588 tarjetas de vales de despen
@@ -543,7 +571,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po90-2026-ocr-pdf-i24@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
 SUMMARY:Informativo · Convocatoria municipal de Juárez para licitaciones
@@ -557,7 +585,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5803557@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · FGR publica días inhábiles 2027 para transparenci
@@ -569,20 +597,8 @@ URL:https://vigiadof.com/p/dof/5803557/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-dof-5803345@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Informativo · Aviso incorpora autoridades a interconexión digita
- l del Poder Judicial Federal
-DESCRIPTION:Aviso administrativo interno del Poder Judicial sin impacto di
- recto en empresas manufactureras.\n\nhttps://vigiadof.com/p/dof/5803345/
-URL:https://vigiadof.com/p/dof/5803345/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-tamps-poe-cli-134-101126-pdf-p11@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Informativo · Tamaulipas convoca licitación para puente internac
@@ -597,7 +613,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po88-2026-ocr-pdf-i8@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Informativo · Convocatoria de licitación pública para pavimenta
@@ -612,7 +628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po88-2026-ocr-pdf-i11@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:Informativo · Convocatoria pública de licitaciones para rehabili
@@ -627,7 +643,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po88-2026-ocr-pdf-i12@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Revisa · Convocatoria de obra pública para parque recreativo en 
@@ -642,7 +658,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-131-031126-pdf-p5@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:Revisa · Tamaulipas licita construcción de puente vehicular en P
@@ -656,7 +672,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-coah-poe-87-ps-30-oct-2026-pdf-p2@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Informativo · Autorizan licencia temporal a titular del Registro 
@@ -669,7 +685,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-coah-poe-87-ord-30-oct-2026-pdf-p40@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Informativo · Convocatoria a asamblea de accionistas de Importaci
@@ -681,7 +697,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-coah-poe-87-ord-30-oct-2026-pdf-p41@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:Informativo · Convocatoria a asamblea de accionistas de Corporaci
@@ -694,7 +710,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5802601@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Informativo · SEMARNAT publica calendario 2026-2027 para observac
@@ -705,37 +721,8 @@ URL:https://vigiadof.com/p/dof/5802601/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-tamps-poe-cli-130-291026-pdf-p8@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Informativo · Licitación pública para mobiliario escolar en Tam
- aulipas
-DESCRIPTION:Gobierno de Tamaulipas convoca licitación 57062002-032-2026 p
- ara adquisición de sillas\, mesas y mesabancos de maestro. Bases disponi
- bles del 29 de octubre al 12 de noviembre de 2026\, costo 18 UMAs ($2\,11
- 1.58 MXN). Junta…\n\nhttps://vigiadof.com/p/tamaulipas/cli-130-291026-p
- df-p8/
-URL:https://vigiadof.com/p/tamaulipas/cli-130-291026-pdf-p8/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-chih-poe-po86-2026-ocr-pdf-i3@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261115
-DTEND;VALUE=DATE:20261116
-SUMMARY:Informativo · Chihuahua aprueba programa 'Ahorra o Nunca' de desc
- uentos en agua
-DESCRIPTION:La Junta Central de Agua y Saneamiento de Chihuahua aprobó el
-  programa 'Ahorra o Nunca' (2026-2027)\, que ofrece hasta 100% de descuen
- to en multas y recargos y hasta 90% en ADS para usuarios domésticos\, mi
- xtos y…\n\nhttps://vigiadof.com/p/chihuahua/po86-2026-ocr-pdf-i3/
-URL:https://vigiadof.com/p/chihuahua/po86-2026-ocr-pdf-i3/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-chih-poe-po86-2026-ocr-pdf-i7@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 SUMMARY:Actúa · Convocatoria de licitación de pavimentación en Morelos
@@ -749,7 +736,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5802199@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · INEGI suspende plazos del Órgano Interno de Contro
@@ -762,24 +749,8 @@ URL:https://vigiadof.com/p/dof/5802199/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-bc-poe-periodico-60-cxxxiii-20261023-seccion-i-i3@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Informativo · Baja California licita mobiliario educativo para es
- cuelas básicas
-DESCRIPTION:La Oficialía Mayor de Gobierno de Baja California convoca a l
- a licitación pública regional 32065001-111-2026 para adquirir mobiliari
- o educativo (pizarrones y mesas) para escuelas de educación básica\, co
- n recursos del…\n\nhttps://vigiadof.com/p/baja-california/periodico-60-
- cxxxiii-20261023-seccion-i-i3/
-URL:https://vigiadof.com/p/baja-california/periodico-60-cxxxiii-20261023-s
- eccion-i-i3/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-dof-5802077@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Reforman Ley Aduanera: embargo precautorio por subvaluac
@@ -793,7 +764,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5801266@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · INEGI publica calendario de días no laborables par
@@ -806,7 +777,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-poj-121-081026-pdf-p16@vigia
-DTSTAMP:20261127T110008Z
+DTSTAMP:20261130T093210Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · CNE aprueba nuevas tarifas de transporte de gas natural 
@@ -817,20 +788,6 @@ DESCRIPTION:La Comisión Nacional de Energía (CNE)\, mediante resolución
  \,199.54 MXN anuales…\n\nhttps://vigiadof.com/p/tamaulipas/poj-121-0810
  26-pdf-p16/
 URL:https://vigiadof.com/p/tamaulipas/poj-121-081026-pdf-p16/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-dof-5799957@vigia
-DTSTAMP:20261127T110008Z
-DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20261114
-SUMMARY:Revisa · Decreto otorga estímulos fiscales para el sorteo 'El Bu
- en Fin' 2026
-DESCRIPTION:El decreto otorga un estímulo fiscal acreditable contra el IS
- R a entidades financieras y emisoras de tarjetas que participen en el sor
- teo 'El Buen Fin' 2026\, por el monto entregado como premios a tarjetahab
- ientes y…\n\nhttps://vigiadof.com/p/dof/5799957/
-URL:https://vigiadof.com/p/dof/5799957/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
