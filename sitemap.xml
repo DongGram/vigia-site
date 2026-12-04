@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://vigiadof.com/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://vigiadof.com/video/2026-12-03/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/video/2026-12-02/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://vigiadof.com/video/2026-12-01/</loc><lastmod>2026-12-01</lastmod></url>
@@ -46,52 +46,87 @@
   <url><loc>https://vigiadof.com/video/2026-09-28/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://vigiadof.com/video/2026-09-25/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://vigiadof.com/video/2026-09-23/</loc><lastmod>2026-09-23</lastmod></url>
-  <url><loc>https://vigiadof.com/dias/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/videos/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/fechas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/temas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/aduanas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/comercio-exterior/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/laboral/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/fiscal/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/normas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/medio-ambiente/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/energia/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/finanzas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/contabilidad/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/tema/licitaciones/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencias/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/sat/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/imss/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/asea/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/cofepris/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/cne/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/inegi/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/shcp/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/economia/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/stps/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/semarnat/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/sener/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/sict/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/salud/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/sader/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/segob/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/anticorrupcion/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/reynosa/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/nuevo-laredo/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/tampico/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/rio-bravo/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/monterrey/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/saltillo/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/torreon/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/dependencia/mexicali/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/empresas/</loc><lastmod>2026-12-03</lastmod></url>
-  <url><loc>https://vigiadof.com/privacidad/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/dias/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/videos/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/fechas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/temas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/aduanas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/comercio-exterior/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/laboral/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/fiscal/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/normas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/medio-ambiente/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/energia/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/finanzas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/contabilidad/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/tema/licitaciones/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencias/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/sat/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/imss/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/infonavit/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/asea/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/cofepris/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/banxico/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/cne/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/inegi/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/shcp/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/economia/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/stps/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/semarnat/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/sener/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/sict/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/salud/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/sader/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/segob/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/anticorrupcion/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/reynosa/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/nuevo-laredo/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/victoria/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/tampico/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/rio-bravo/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/monterrey/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/saltillo/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/torreon/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dependencia/mexicali/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/empresas/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/privacidad/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/dia/2026-12-04/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806624/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806625/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806630/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806632/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806633/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806636/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806646/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806648/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://vigiadof.com/p/dof/5806652/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://vigiadof.com/dia/2026-12-03/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806451/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806458/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806460/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806480/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-anexo-pdf-annex/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p45/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p50/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p53/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p56/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p59/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p60/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p61/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p63/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p65/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p66/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p67/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p68/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p69/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p70/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p71/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/tamaulipas/cli-145-031226-pdf-p72/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/nuevo-leon/174851-000001-i3/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/baja-california/periodico-66-cxxxiii-2026123-numero-especial-seccion-i-i1/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/baja-california/periodico-66-cxxxiii-2026123-numero-especial-i1/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/baja-california/periodico-66-cxxxiii-2026123-numero-especial-i2/</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://vigiadof.com/p/baja-california/periodico-66-cxxxiii-2026123-numero-especial-i3/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://vigiadof.com/dia/2026-12-02/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806445/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5806331/</loc><lastmod>2026-12-02</lastmod></url>
@@ -1222,8 +1257,4 @@
   <url><loc>https://vigiadof.com/p/dof/5798063/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5798065/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://vigiadof.com/p/dof/5798067/</loc><lastmod>2026-09-07</lastmod></url>
-  <url><loc>https://vigiadof.com/dia/2026-09-04/</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://vigiadof.com/p/coahuila/71-cs-04-sep-2026-pdf-p1/</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://vigiadof.com/p/coahuila/71-ts-04-sep-26-pdf-p1/</loc><lastmod>2026-09-04</lastmod></url>
-  <url><loc>https://vigiadof.com/p/coahuila/71-ps-04-sep-2026-pdf-p2/</loc><lastmod>2026-09-04</lastmod></url>
 </urlset>
