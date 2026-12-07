@@ -96,6 +96,7 @@ kbd { font: 500 .72rem var(--mono); border: 1px solid var(--line-2); border-bott
 .btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); }
 .btn svg { width: 19px; height: 19px; fill: currentColor; }
 .btn-wa { background: var(--wa); color: #fff; }
+.btn-yt { background: #cc0000; color: #fff; }
 .btn-ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line-2); }
 .btn-ghost:hover { background: var(--surface); }
 
