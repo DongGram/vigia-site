@@ -41,6 +41,13 @@
       : `En vigor desde el ${d} de ${MES[m - 1]} de ${y}`;
     el.classList.toggle("is-soon", n >= 0 && n <= 7);
   });
+  // the pay dates (the site is built on weekdays): counted from the reader's today; a date gone by leaves the list
+  $$("[data-pay]").forEach((el) => {
+    const [y, m, d] = el.dataset.pay.split("-").map(Number);
+    const n = Math.round((new Date(y, m - 1, d) - today) / 864e5);
+    if (n < 0) { const li = el.closest("li"); if (li) li.hidden = true; return; }
+    el.textContent = KO ? (n > 1 ? `${n}일 뒤` : n === 1 ? "내일" : "오늘") : (n > 1 ? `en ${n} días` : n === 1 ? "mañana" : "hoy");
+  });
 
   /* reading progress on publication pages */
   const bar = $(".progress");
