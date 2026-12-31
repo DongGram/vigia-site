@@ -8,8 +8,36 @@ X-WR-TIMEZONE:America/Mexico_City
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:mx-dof-5810007@vigia
+DTSTAMP:20261231T104539Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Informativo · Reglas de Operación del Programa Nacional de Becas
+  Artísticas y Culturales 2027
+DESCRIPTION:La Secretaría de Cultura emite las Reglas de Operación del P
+ rograma Nacional de Becas Artísticas y Culturales S303 para 2027\, que s
+ ustituyen las de 2026 y entran en vigor al día siguiente de su publicaci
+ ón en el DOF.\n\nhttps://vigiadof.com/p/dof/5810007/
+URL:https://vigiadof.com/p/dof/5810007/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mx-dof-5809977@vigia
+DTSTAMP:20261231T104539Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Actúa · Publican Anexo 2 de la Resolución Miscelánea Fiscal 20
+ 27
+DESCRIPTION:El SAT publicó el Anexo 2 de la Resolución Miscelánea Fisca
+ l para 2027\, que forma parte de las disposiciones fiscales aplicables du
+ rante el ejercicio. Las empresas deben revisar su contenido específico (
+ cuotas\, tasas o…\n\nhttps://vigiadof.com/p/dof/5809977/
+URL:https://vigiadof.com/p/dof/5809977/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mx-dof-5809916@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Actúa · Publican Anexo 1 de la Resolución Miscelánea Fiscal 20
@@ -23,7 +51,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5809166@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · Reglas de Operación 2027 de la Beca Universal Beni
@@ -37,7 +65,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5809168@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · SEP emite reglas de operación de la Beca Universal
@@ -51,7 +79,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5809030@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Informativo · Días inhábiles 2027 de la Casa de Moneda de Méxi
@@ -64,7 +92,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5809048@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · CIATEC A.C. publica días inhábiles 2027-2028
@@ -76,7 +104,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po101-2026-pdf-i1@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Leyes de Ingresos 2027 de varios municipios de Chihuahua
@@ -89,7 +117,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5808110@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · CNSF actualiza el Registro General de Reaseguradora
@@ -103,7 +131,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5808142@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · Suspensión de plazos del Instituto para Devolver a
@@ -117,7 +145,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-nl-poe-174884-000006-i4@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Apodaca aprueba descuentos en el impuesto predial 2027
@@ -131,7 +159,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-nl-poe-174884-000001-i8@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · Calendario de días inhábiles 2027-2028 del CONALE
@@ -145,7 +173,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-ext-no-53-181226-2-pdf-66-1729@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Tamaulipas expide Ley de Ingresos 2027 y reforma leyes f
@@ -159,23 +187,8 @@ URL:https://vigiadof.com/p/tamaulipas/cli-ext-no-53-181226-2-pdf-66-1729/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-tamps-poe-cli-150-161226-anexo-2-pdf-annex@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Revisa · Camargo\, Tamaulipas adopta Modelos Nacionales de Homolo
- gación de Trámites y Servicios
-DESCRIPTION:El Municipio de H. Camargo\, Tamaulipas\, mediante acuerdo pub
- licado el 16 de diciembre de 2026\, adopta e implementa 17 Modelos Nacion
- ales de Homologación de Trámites y Servicios (108 trámites) en materia
- s como agua…\n\nhttps://vigiadof.com/p/tamaulipas/cli-150-161226-anexo-
- 2-pdf-annex/
-URL:https://vigiadof.com/p/tamaulipas/cli-150-161226-anexo-2-pdf-annex/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-coah-poe-100-qs-15-dic-2026-pdf-p1@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · Presupuesto 2027 de Pensiones de Trabajadores Munic
@@ -189,7 +202,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5807521@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · INDAABIN anuncia periodo vacacional del segundo sem
@@ -203,7 +216,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5807525@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · CentroGeo publica días inhábiles para 2027
@@ -214,7 +227,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po99-2026-pdf-i1@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Chihuahua publica tablas de valores catastrales 2027 y l
@@ -228,7 +241,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-68-cxxxiii-20261211-indice-i7@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Revisa · CESPT Tijuana publica convocatoria pública No. 05 para 
@@ -243,24 +256,8 @@ URL:https://vigiadof.com/p/baja-california/periodico-68-cxxxiii-20261211-i
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-bc-poe-periodico-68-cxxxiii-20261211-indice-i21@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Informativo · Convocatoria pública de licitación de obra en San
-  Quintín\, B.C.
-DESCRIPTION:El Ayuntamiento de San Quintín convoca a la licitación LO-FO
- RTAMUN-005-26 para pavimentación en Ejido Nuevo Baja California\, con re
- cursos FORTAMUN 2026. Costo de bases: $4\,692.40 MXN (40 UMA). Calificaci
- ón de…\n\nhttps://vigiadof.com/p/baja-california/periodico-68-cxxxiii-
- 20261211-indice-i21/
-URL:https://vigiadof.com/p/baja-california/periodico-68-cxxxiii-20261211-i
- ndice-i21/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-dof-5807406@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:Actúa · CONSAR publica días inhábiles 2027 para Afores y entid
@@ -274,7 +271,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5807417@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · INDAUTOR suspende atención al público del 21 dic 
@@ -288,7 +285,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-147-091226-pdf-p19@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:Revisa · DIF Tamaulipas licita contrato plurianual de pañales de
@@ -302,23 +299,8 @@ URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p19/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-tamps-poe-cli-147-091226-pdf-p22@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Informativo · Reynosa convoca licitación para medicamentos de em
- pleados municipales
-DESCRIPTION:El Municipio de Reynosa convoca a la Licitación Pública Naci
- onal DA-REY-RFE-001-2026-LP para el suministro de medicamentos a personal
-  activo\, jubilados y pensionados municipales\, pagado con recursos feder
- ales. Costo de…\n\nhttps://vigiadof.com/p/tamaulipas/cli-147-091226-pdf
- -p22/
-URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p22/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-tamps-poe-cli-147-091226-pdf-p24@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Revisa · Reynosa convoca licitación para suministro de combustib
@@ -332,68 +314,8 @@ URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p24/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:mx-tamps-poe-cli-147-091226-pdf-p26@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Revisa · Reynosa licita adquisición de 80\,000 vales de gasolina
-  para 2027
-DESCRIPTION:El Municipio de Reynosa convoca a Licitación Pública Naciona
- l Presencial No. DA-REY-RFE-005-2026-LP para adquirir 80\,000 vales de ga
- solina (costo de bases $1\,000.00 MXN) para dependencias municipales en e
- l ejercicio…\n\nhttps://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p2
- 6/
-URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p26/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-tamps-poe-cli-147-091226-pdf-p27@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Revisa · Convocatoria de licitación pública para servicio de em
- bellecimiento en Reynosa
-DESCRIPTION:El Municipio de Reynosa\, Tamaulipas\, convoca a la Licitació
- n Pública Nacional No. DA-REY-FORTAMUN-006-2026-LP para el Servicio Inte
- gral de Embellecimiento y Conservación de Áreas Públicas (Zona Sur 3)\
- , financiado con…\n\nhttps://vigiadof.com/p/tamaulipas/cli-147-091226-p
- df-p27/
-URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p27/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-tamps-poe-cli-147-091226-pdf-p28@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Revisa · Reynosa convoca licitación para servicio de embellecimi
- ento de áreas públicas
-DESCRIPTION:El Municipio de Reynosa\, Tamaulipas convoca la Licitación P
- ública Nacional Presencial No. DA-REY-FORTAMUN-007-2026-LP para el Servi
- cio Integral de Embellecimiento y Conservación de Áreas Públicas en la
-  Zona Sur 2\,…\n\nhttps://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-
- p28/
-URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p28/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mx-tamps-poe-cli-147-091226-pdf-p29@vigia
-DTSTAMP:20261230T104534Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:Revisa · Reynosa convoca licitación pública para servicio de em
- bellecimiento de áreas públicas
-DESCRIPTION:El Ayuntamiento de Reynosa\, Tamaulipas publica la Licitación
-  Pública Nacional Presencial No. DA-REY-FORTAMUN-008-2026-LP para el Ser
- vicio Integral de Embellecimiento y Conservación de 44 plazas\, 7 áreas
-  verdes\, 3…\n\nhttps://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p2
- 9/
-URL:https://vigiadof.com/p/tamaulipas/cli-147-091226-pdf-p29/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mx-tamps-poe-cli-147-091226-pdf-p30@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:Revisa · Reynosa convoca licitación pública para servicio de em
@@ -408,7 +330,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806924@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · PENSIONISSSTE fija comisión de 0.52% anual para 20
@@ -422,7 +344,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806926@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · IMSS actualiza costos unitarios por nivel de atención m
@@ -436,7 +358,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-146-081226-pdf-p9@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Revisa · Licitación pública estatal en Tamaulipas y acuerdo de 
@@ -451,7 +373,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806800@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · PROFECO publica días inhábiles y vacaciones 2026-
@@ -465,7 +387,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-chih-poe-po97-2026-pdf-i26@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
 SUMMARY:Informativo · IEE Chihuahua fija plazo para retirar propaganda de
@@ -480,7 +402,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806636@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Infonavit publica días inhábiles para 2027
@@ -493,7 +415,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-145-031226-anexo-pdf-annex@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Tamaulipas aprueba valores catastrales 2027 para predios
@@ -508,7 +430,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-145-031226-pdf-p65@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
 SUMMARY:Informativo · Convocatoria de licitación pública en Río Bravo\
@@ -523,7 +445,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806117@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Revisa · SICT publica días inhábiles de diciembre 2026 y enero 
@@ -537,7 +459,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806132@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:Informativo · Convocatoria a Convención Obrero Patronal del Cont
@@ -551,7 +473,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5806134@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · FOVISSSTE aprueba programa de vivienda 2027 con 61\
@@ -565,7 +487,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-poj-142-261126-pdf-p13@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Gasoductos de Tamaulipas publica tarifas de transporte d
@@ -579,7 +501,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-140-241126-pdf-p4@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Decreto federal reforma la Ley Aduanera en materia de va
@@ -594,7 +516,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5803871@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · FOVISSSTE aprueba Programa de Financiamiento 2027 c
@@ -608,7 +530,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-cli-137-171126-pdf-p3@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Suprimen Juntas Especiales de Conciliación y Arbitraje 
@@ -623,7 +545,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-bc-poe-periodico-63-cxxxiii-20261113-indice-i4@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:Informativo · UABC convoca licitación para construir hospital de
@@ -639,7 +561,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5803757@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · Se expide la Ley de Ingresos de la Federación para 2027
@@ -652,7 +574,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5803557@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · FGR publica días inhábiles 2027 para transparenci
@@ -665,7 +587,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5802199@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:Informativo · INEGI suspende plazos del Órgano Interno de Contro
@@ -679,7 +601,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5802077@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Actúa · Reforman Ley Aduanera: embargo precautorio por subvaluac
@@ -693,7 +615,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-dof-5801266@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Informativo · INEGI publica calendario de días no laborables par
@@ -706,7 +628,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mx-tamps-poe-poj-121-081026-pdf-p16@vigia
-DTSTAMP:20261230T104534Z
+DTSTAMP:20261231T104539Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:Revisa · CNE aprueba nuevas tarifas de transporte de gas natural 
